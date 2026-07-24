@@ -76,40 +76,25 @@ streamlit run app.py
 
 ## 📸 Screenshots
 
-Add your screenshots inside a folder named **screenshots**.
-
-Example:
-
-```
-screenshots/
-│── login.png
-│── home.png
-│── entry.png
-│── graph.png
-│── emotion.png
-```
-
-Then display them like this:
-
-```markdown
 ### Login Page
 
 ![Login](screenshots/login.png)
 
-### Dashboard
+### Home Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Home](screenshots/home.png)
 
-### Sentiment Analysis
+### Diary Entry
 
-![Sentiment](screenshots/sentiment_analysis.png)
+![Diary Entry](screenshots/entry.png)
 
-### Mood Visualization
+### Mood Graph
 
-![Mood Graph](screenshots/mood_graph.png)
-```
+![Mood Graph](screenshots/graph.png)
 
----
+### Delete Entry & Word Cloud
+
+![Word Cloud](screenshots/delete%20entry%20and%20word%20cloud.png)
 
 ## 🎯 Learning Outcomes
 
