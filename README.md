@@ -83,11 +83,10 @@ Example:
 ```
 screenshots/
 │── login.png
-│── dashboard.png
-│── diary_entry.png
-│── sentiment_analysis.png
-│── mood_graph.png
-│── pdf_report.png
+│── home.png
+│── entry.png
+│── graph.png
+│── emotion.png
 ```
 
 Then display them like this:
