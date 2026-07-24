@@ -1,0 +1,8 @@
+streamlit
+pandas
+textblob
+vaderSentiment
+matplotlib
+wordcloud
+bcrypt
+reportlab
